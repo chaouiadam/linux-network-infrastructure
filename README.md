@@ -66,25 +66,25 @@ Developed as part of my Informatics and Security studies at Seneca Polytechnic.
 
 flowchart TD
 
-&#x20;   **A[Windows Host - VirtualBox]**
+    A[Windows Host - VirtualBox]
 
-&#x20;   **A --> B[Internal Network - 192.168.3.0/29]**
+    A --> B[Internal Network - 192.168.3.0/29]
 
-&#x20;   **B --> C[Ubuntu Gateway - 192.168.3.1]**
+    B --> C[Ubuntu Gateway - 192.168.3.1]
 
-&#x20;   **B --> D[Ubuntu Node - 192.168.3.2]**
+    B --> D[Ubuntu Node - 192.168.3.2]
 
-&#x20;   **B --> E[Kali Linux - 192.168.3.3]**
+    B --> E[Kali Linux - 192.168.3.3]
 
-&#x20;   **C --> F[Wazuh SIEM]**
+    C --> F[Wazuh SIEM]
 
-&#x20;   **C --> G[OpenCanary Honeypot]**
+    C --> G[OpenCanary Honeypot]
 
-&#x20;   **C --> H[SSH and Access Control]**
+    C --> H[SSH and Access Control]
 
-&#x20;   **E -. Security Events .-> F**
+    E -. Security Events .-> F
 
-&#x20;   **E -. Controlled Testing .-> G**
+    E -. Controlled Testing .-> G
 
 ```
 
@@ -268,7 +268,7 @@ All security testing was performed within an authorized virtual laboratory envir
 
 
 
-**Adam Chaoui**
+Adam Chaoui
 
 
 
