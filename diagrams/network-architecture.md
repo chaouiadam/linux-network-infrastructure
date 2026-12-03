@@ -1,8 +1,8 @@
-\# Network Architecture
+﻿# Network Architecture
 
 
 
-\## Virtual Environment
+## Virtual Environment
 
 
 
@@ -14,21 +14,21 @@ The infrastructure consists of three virtual machines deployed using Oracle Virt
 
 flowchart TD
 
-&#x20;   A\[Windows Host - VirtualBox]
+&#x20;   A[Windows Host - VirtualBox]
 
-&#x20;   A --> B\[Internal Network - 192.168.3.0/29]
+&#x20;   A --> B[Internal Network - 192.168.3.0/29]
 
-&#x20;   B --> C\[Ubuntu Gateway - 192.168.3.1]
+&#x20;   B --> C[Ubuntu Gateway - 192.168.3.1]
 
-&#x20;   B --> D\[Ubuntu Node - 192.168.3.2]
+&#x20;   B --> D[Ubuntu Node - 192.168.3.2]
 
-&#x20;   B --> E\[Kali Linux - 192.168.3.3]
+&#x20;   B --> E[Kali Linux - 192.168.3.3]
 
-&#x20;   C --> F\[Wazuh SIEM]
+&#x20;   C --> F[Wazuh SIEM]
 
-&#x20;   C --> G\[OpenCanary Honeypot]
+&#x20;   C --> G[OpenCanary Honeypot]
 
-&#x20;   C --> H\[SSH and Access Control]
+&#x20;   C --> H[SSH and Access Control]
 
 &#x20;   E -. Security Events .-> F
 
@@ -38,7 +38,7 @@ flowchart TD
 
 
 
-\## IP Addressing
+## IP Addressing
 
 
 
@@ -54,39 +54,39 @@ flowchart TD
 
 
 
-\- Network: 192.168.3.0/29
+- Network: 192.168.3.0/29
 
-\- Subnet mask: 255.255.255.248
+- Subnet mask: 255.255.255.248
 
-\- Broadcast: 192.168.3.7
+- Broadcast: 192.168.3.7
 
-\- Network type: VirtualBox Internal Network
+- Network type: VirtualBox Internal Network
 
-\- Additional NAT adapters provide outbound connectivity.
-
-
-
-\## Security Controls
+- Additional NAT adapters provide outbound connectivity.
 
 
 
-\- Linux group-based access control
-
-\- Restricted file and directory permissions
-
-\- SSH remote administration
-
-\- Wazuh security monitoring
-
-\- Real-time file integrity monitoring
-
-\- OpenCanary HTTP decoy
-
-\- Security log analysis and email reporting
+## Security Controls
 
 
 
-\## Validation and Limitations
+- Linux group-based access control
+
+- Restricted file and directory permissions
+
+- SSH remote administration
+
+- Wazuh security monitoring
+
+- Real-time file integrity monitoring
+
+- OpenCanary HTTP decoy
+
+- Security log analysis and email reporting
+
+
+
+## Validation and Limitations
 
 
 

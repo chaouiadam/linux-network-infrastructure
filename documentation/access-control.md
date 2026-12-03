@@ -1,8 +1,8 @@
-\# Linux Identity and Access Management
+﻿# Linux Identity and Access Management
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -10,7 +10,7 @@ Implemented group-based access control within a Linux environment to protect sen
 
 
 
-\## User Management
+## User Management
 
 
 
@@ -30,7 +30,7 @@ Three test accounts were configured to demonstrate different access privileges.
 
 
 
-\## File and Directory Permissions
+## File and Directory Permissions
 
 
 
@@ -38,9 +38,9 @@ Protected directories:
 
 
 
-\- /shared
+- /shared
 
-\- /Logs
+- /Logs
 
 
 
@@ -58,11 +58,11 @@ Access was restricted to the owner and authorized security group.
 
 
 
-!\[File Permissions](../screenshots/07-file-permissions.png)
+![File Permissions](../screenshots/07-file-permissions.png)
 
 
 
-\## Access Validation
+## Access Validation
 
 
 
@@ -74,11 +74,11 @@ Alice and Eve received permission-denied errors when attempting to access restri
 
 
 
-!\[Unauthorized Access Denied](../screenshots/08-access-denied.png)
+![Unauthorized Access Denied](../screenshots/08-access-denied.png)
 
 
 
-\## SSH Remote Administration
+## SSH Remote Administration
 
 
 
@@ -94,29 +94,29 @@ Bob's authorized SSH key was restricted to the Kali source address.
 
 
 
-!\[SSH Access](../screenshots/09-ssh-access.png)
+![SSH Access](../screenshots/09-ssh-access.png)
 
 
 
-\## Security Principles Demonstrated
+## Security Principles Demonstrated
 
 
 
-\- Principle of least privilege
+- Principle of least privilege
 
-\- Group-based access control
+- Group-based access control
 
-\- Linux discretionary access control
+- Linux discretionary access control
 
-\- Secure remote administration
+- Secure remote administration
 
-\- User authentication
+- User authentication
 
-\- Security control validation
+- Security control validation
 
 
 
-\## Outcome
+## Outcome
 
 
 

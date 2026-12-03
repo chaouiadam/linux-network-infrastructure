@@ -1,8 +1,8 @@
-\# Security Monitoring and Detection
+﻿# Security Monitoring and Detection
 
 
 
-\## 1. Wazuh SIEM Deployment
+## 1. Wazuh SIEM Deployment
 
 
 
@@ -10,19 +10,19 @@ Deployed Wazuh 4.12 on an Ubuntu Gateway to provide centralized security monitor
 
 
 
-\### Components
+### Components
 
 
 
-\- Wazuh Manager
+- Wazuh Manager
 
-\- Wazuh Indexer
+- Wazuh Indexer
 
-\- Wazuh Dashboard
+- Wazuh Dashboard
 
-\- Filebeat
+- Filebeat
 
-\- Wazuh Agent on Kali Linux
+- Wazuh Agent on Kali Linux
 
 
 
@@ -30,11 +30,11 @@ All central services were verified as active, and the Kali agent successfully co
 
 
 
-!\[Wazuh Dashboard](../screenshots/03-wazuh-dashboard.png)
+![Wazuh Dashboard](../screenshots/03-wazuh-dashboard.png)
 
 
 
-\## 2. File Integrity Monitoring (FIM)
+## 2. File Integrity Monitoring (FIM)
 
 
 
@@ -42,9 +42,9 @@ Configured real-time monitoring of two protected directories:
 
 
 
-\- /shared
+- /shared
 
-\- /Logs
+- /Logs
 
 
 
@@ -68,11 +68,11 @@ Events were successfully indexed and displayed in the Wazuh Dashboard.
 
 
 
-!\[File Integrity Events](../screenshots/05-file-integrity-events.png)
+![File Integrity Events](../screenshots/05-file-integrity-events.png)
 
 
 
-\## 3. OpenCanary Honeypot
+## 3. OpenCanary Honeypot
 
 
 
@@ -80,19 +80,19 @@ Deployed an OpenCanary HTTP decoy within the isolated virtual network.
 
 
 
-\### Configuration
+### Configuration
 
 
 
-\- IP address: 192.168.3.1
+- IP address: 192.168.3.1
 
-\- Port: 8081
+- Port: 8081
 
-\- Protocol: HTTP
+- Protocol: HTTP
 
-\- Logging format: JSON
+- Logging format: JSON
 
-\- Service management: systemd
+- Service management: systemd
 
 
 
@@ -104,11 +104,11 @@ The event was collected by Wazuh and matched custom rule 100100 with severity le
 
 
 
-!\[Honeypot Detection](../screenshots/06-honeypot-alert.png)
+![Honeypot Detection](../screenshots/06-honeypot-alert.png)
 
 
 
-\## 4. Security Log Monitoring
+## 4. Security Log Monitoring
 
 
 
@@ -116,13 +116,13 @@ Implemented a Bash monitoring utility that:
 
 
 
-\- Scans protected monitoring files.
+- Scans protected monitoring files.
 
-\- Identifies FAIL and FAILURE entries.
+- Identifies FAIL and FAILURE entries.
 
-\- Records timestamps and matching lines.
+- Records timestamps and matching lines.
 
-\- Generates private notification reports.
+- Generates private notification reports.
 
 
 
@@ -130,7 +130,7 @@ Email delivery was successfully tested manually using SMTP with STARTTLS.
 
 
 
-\## 5. Security Testing Scope
+## 5. Security Testing Scope
 
 
 
@@ -142,19 +142,19 @@ Detection events represent controlled simulations, not real security breaches.
 
 
 
-\## 6. Limitations and Future Improvements
+## 6. Limitations and Future Improvements
 
 
 
-\- Complete final Gateway reboot validation.
+- Complete final Gateway reboot validation.
 
-\- Automate email notification delivery.
+- Automate email notification delivery.
 
-\- Expand endpoint monitoring.
+- Expand endpoint monitoring.
 
-\- Develop additional detection rules.
+- Develop additional detection rules.
 
-\- Create incident response procedures.
+- Create incident response procedures.
 
 
 
