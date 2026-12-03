@@ -1,0 +1,27 @@
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+id_rsa
+id_ed25519
+*credentials*
+*password*
+*secrets*
+.msmtprc
+
+# Virtual machine files
+*.vdi
+*.vmdk
+*.vbox
+*.ova
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Operating system files
+Thumbs.db
+.DS_Store

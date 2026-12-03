@@ -1,0 +1,17 @@
+<!-- Wazuh File Integrity Monitoring Example -->
+<!-- Reconstructed from the Linux security lab -->
+
+<ossec_config>
+  <syscheck>
+    <disabled>no</disabled>
+
+    <directories check_all="yes" realtime="yes">
+      /shared
+    </directories>
+
+    <directories check_all="yes" realtime="yes">
+      /Logs
+    </directories>
+
+  </syscheck>
+</ossec_config>
